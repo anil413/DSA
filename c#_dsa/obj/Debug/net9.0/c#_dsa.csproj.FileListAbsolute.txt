@@ -1,0 +1,15 @@
+C:\Users\lenovo\OneDrive\Desktop\DSA\c#_dsa\bin\Debug\net9.0\c#_dsa.exe
+C:\Users\lenovo\OneDrive\Desktop\DSA\c#_dsa\bin\Debug\net9.0\c#_dsa.deps.json
+C:\Users\lenovo\OneDrive\Desktop\DSA\c#_dsa\bin\Debug\net9.0\c#_dsa.runtimeconfig.json
+C:\Users\lenovo\OneDrive\Desktop\DSA\c#_dsa\bin\Debug\net9.0\c#_dsa.dll
+C:\Users\lenovo\OneDrive\Desktop\DSA\c#_dsa\bin\Debug\net9.0\c#_dsa.pdb
+C:\Users\lenovo\OneDrive\Desktop\DSA\c#_dsa\obj\Debug\net9.0\c#_dsa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\OneDrive\Desktop\DSA\c#_dsa\obj\Debug\net9.0\c#_dsa.AssemblyInfoInputs.cache
+C:\Users\lenovo\OneDrive\Desktop\DSA\c#_dsa\obj\Debug\net9.0\c#_dsa.AssemblyInfo.cs
+C:\Users\lenovo\OneDrive\Desktop\DSA\c#_dsa\obj\Debug\net9.0\c#_dsa.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\OneDrive\Desktop\DSA\c#_dsa\obj\Debug\net9.0\c#_dsa.sourcelink.json
+C:\Users\lenovo\OneDrive\Desktop\DSA\c#_dsa\obj\Debug\net9.0\c#_dsa.dll
+C:\Users\lenovo\OneDrive\Desktop\DSA\c#_dsa\obj\Debug\net9.0\refint\c#_dsa.dll
+C:\Users\lenovo\OneDrive\Desktop\DSA\c#_dsa\obj\Debug\net9.0\c#_dsa.pdb
+C:\Users\lenovo\OneDrive\Desktop\DSA\c#_dsa\obj\Debug\net9.0\c#_dsa.genruntimeconfig.cache
+C:\Users\lenovo\OneDrive\Desktop\DSA\c#_dsa\obj\Debug\net9.0\ref\c#_dsa.dll
